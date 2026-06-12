@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeadCraft — Система роста бизнеса | Таргет, ИИ-менеджеры, CRM, Автоматизация</title>
+  <meta name="description" content="Создаём систему, которая приносит клиентов даже когда вы отдыхаете. Таргетированная реклама, ИИ-менеджеры, CRM и автоматизация бизнеса под ключ в Бишкеке." />
+  <meta name="keywords" content="таргетированная реклама, CRM, ИИ менеджер, автоматизация, маркетинг, Бишкек" />
+  <meta property="og:title" content="LeadCraft — Система роста бизнеса" />
+  <meta property="og:description" content="Создаём систему, которая приносит клиентов даже когда вы отдыхаете." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"LeadCraft","description":"Digital-агентство: таргет, ИИ-менеджеры, CRM, сайты и автоматизация бизнеса под ключ.","url":"https://leadcraft.agency","contactPoint":{"@type":"ContactPoint","telephone":"+996508148962","contactType":"customer service"},"sameAs":["https://www.instagram.com/bekbolsun.pro","https://www.instagram.com/leadcraft_agence"]}
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- PARTICLES BACKGROUND -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- ========== HEADER ========== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <div class="logo__icon">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <path d="M16 2L28 9V23L16 30L4 23V9L16 2Z" stroke="url(#logoGrad)" stroke-width="1.5"/>
+          <path d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z" fill="url(#logoGrad)" opacity="0.6"/>
+          <circle cx="16" cy="16" r="3" fill="url(#logoGrad)"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#a855f7"/>
+              <stop offset="100%" stop-color="#38bdf8"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span class="logo__text">LeadCraft</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <ul class="nav__list">
+        <li><a href="#about" class="nav__link">О нас</a></li>
+        <li><a href="#directions" class="nav__link">Направления</a></li>
+        <li><a href="#services" class="nav__link">Услуги</a></li>
+        <li><a href="#packages" class="nav__link">Пакеты</a></li>
+        <li><a href="#cases" class="nav__link">Кейсы</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contact" class="btn btn--primary header__cta">Получить консультацию</a>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <div class="mobile-nav__overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav__panel">
+    <ul class="mobile-nav__list">
+      <li><a href="#about" class="mobile-nav__link">О нас</a></li>
+      <li><a href="#directions" class="mobile-nav__link">Направления</a></li>
+      <li><a href="#services" class="mobile-nav__link">Услуги</a></li>
+      <li><a href="#packages" class="mobile-nav__link">Пакеты</a></li>
+      <li><a href="#cases" class="mobile-nav__link">Кейсы</a></li>
+      <li><a href="#faq" class="mobile-nav__link">FAQ</a></li>
+      <li><a href="#contact" class="mobile-nav__link mobile-nav__cta">Получить консультацию</a></li>
+    </ul>
+  </div>
+</div>
+
+<main>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="hero__bg"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__particles"></div>
+
+  <!-- Floating orbs -->
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+
+  <div class="container hero__inner">
+    <div class="hero__content reveal-up">
+      <div class="hero__badge">
+        <span class="badge__pulse"></span>
+        <span>Открылись в 2026 году · Команда 10+ специалистов</span>
+      </div>
+
+      <h1 class="hero__title">
+        Создаём систему,<br/>
+        <span class="hero__title-accent">которая приносит клиентов</span><br/>
+        даже когда вы отдыхаете
+      </h1>
+
+      <p class="hero__subtitle">
+        Таргетированная реклама, ИИ-менеджеры, CRM-системы, сайты и автоматизация бизнеса под ключ.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary btn--lg btn--glow">
+          Получить аудит бесплатно
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.5 9H14.5M14.5 9L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#services" class="btn btn--ghost btn--lg">
+          Посмотреть услуги
+        </a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-val"><span class="counter" data-target="50">0</span>+</div>
+          <div class="hero__stat-label">проектов</div>
+        </div>
+        <div class="hero__stat-sep"></div>
+        <div class="hero__stat">
+          <div class="hero__stat-val"><span class="counter" data-target="10">0</span>+</div>
+          <div class="hero__stat-label">специалистов</div>
+        </div>
+        <div class="hero__stat-sep"></div>
+        <div class="hero__stat">
+          <div class="hero__stat-val"><span class="counter" data-target="24">0</span>/7</div>
+          <div class="hero__stat-label">ИИ работает</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal-right">
+      <div class="hero__dashboard glass-card">
+        <div class="dashboard__topbar">
+          <div class="dash__dots"><span></span><span></span><span></span></div>
+          <div class="dash__title">LeadCraft Dashboard</div>
+          <div class="dash__status"><span class="dot-live"></span>Live</div>
+        </div>
+        <div class="dashboard__body">
+          <div class="dash__chart-wrap">
+            <div class="dash__chart-label">Заявки за месяц</div>
+            <div class="dash__bars">
+              <div class="dash__bar" style="--h:35%"><div class="dash__bar-fill"></div><span>Пн</span></div>
+              <div class="dash__bar" style="--h:55%"><div class="dash__bar-fill"></div><span>Вт</span></div>
+              <div class="dash__bar" style="--h:42%"><div class="dash__bar-fill"></div><span>Ср</span></div>
+              <div class="dash__bar" style="--h:75%"><div class="dash__bar-fill"></div><span>Чт</span></div>
+              <div class="dash__bar" style="--h:63%"><div class="dash__bar-fill"></div><span>Пт</span></div>
+              <div class="dash__bar dash__bar--accent" style="--h:92%"><div class="dash__bar-fill"></div><span>Сб</span></div>
+              <div class="dash__bar" style="--h:80%"><div class="dash__bar-fill"></div><span>Вс</span></div>
+            </div>
+          </div>
+          <div class="dash__metrics">
+            <div class="dash__metric">
+              <div class="dash__metric-icon">📈</div>
+              <div>
+                <div class="dash__metric-val">+312%</div>
+                <div class="dash__metric-label">Рост заявок</div>
+              </div>
+            </div>
+            <div class="dash__metric">
+              <div class="dash__metric-icon">🤖</div>
+              <div>
+                <div class="dash__metric-val">24/7</div>
+                <div class="dash__metric-label">ИИ активен</div>
+              </div>
+            </div>
+          </div>
+          <div class="dash__pipeline">
+            <div class="dash__pipe-label">Воронка продаж</div>
+            <div class="dash__pipe-stages">
+              <div class="dash__pipe-stage" style="--w:100%;--c:#a855f7">Лид <span>48</span></div>
+              <div class="dash__pipe-stage" style="--w:70%;--c:#8b5cf6">Квал. <span>34</span></div>
+              <div class="dash__pipe-stage" style="--w:48%;--c:#6366f1">Сделка <span>23</span></div>
+              <div class="dash__pipe-stage" style="--w:28%;--c:#38bdf8">Закрыт <span>14</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Floating tags -->
+      <div class="hero__tag hero__tag--1">
+        <span class="tag__icon">✓</span> Новая заявка получена
+      </div>
+      <div class="hero__tag hero__tag--2">
+        <span class="tag__icon">🤖</span> ИИ ответил клиенту
+      </div>
+      <div class="hero__tag hero__tag--3">
+        <span class="tag__icon">💰</span> Сделка закрыта!
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll-hint">
+    <div class="scroll__mouse"></div>
+    <span>Прокрутите вниз</span>
+  </div>
+</section>
+
+
+<!-- ========== ABOUT ========== -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about__inner">
+      <div class="about__left reveal-up">
+        <div class="section__eyebrow">О компании</div>
+        <h2 class="section__title">Мы не просто запускаем рекламу.<br/><span class="text-grad">Мы строим систему.</span></h2>
+        <p class="about__text">
+          LeadCraft открылась в <strong>2026 году</strong> с одной миссией — помочь бизнесу не просто получать заявки, а выстраивать полноценную систему привлечения и удержания клиентов.
+        </p>
+        <p class="about__text">
+          Наша команда из <strong>10+ специалистов</strong> — таргетологи, маркетологи, CRM-специалисты, AI-разработчики, веб-разработчики и аналитики — работает как единый организм, где каждый элемент усиливает другой.
+        </p>
+        <p class="about__text">
+          Мы создаём систему, которая помогает бизнесу расти и держать все процессы под контролем. Пока вы занимаетесь делом — система работает за вас.
+        </p>
+        <a href="#contact" class="btn btn--primary">Познакомиться с командой</a>
+
+        <div class="about__team-tags">
+          <span class="team-tag">🎯 Таргетологи</span>
+          <span class="team-tag">📊 Маркетологи</span>
+          <span class="team-tag">🗄️ CRM-специалисты</span>
+          <span class="team-tag">🤖 AI-специалисты</span>
+          <span class="team-tag">💻 Разработчики</span>
+          <span class="team-tag">📈 Аналитики</span>
+        </div>
+      </div>
+
+      <div class="about__cards reveal-right">
+        <div class="about__card glass-card">
+          <div class="about__card-icon">⚡</div>
+          <h3>Системный подход</h3>
+          <p>Не точечные действия, а выстроенная экосистема: реклама → заявка → автоответ → CRM → продажа.</p>
+        </div>
+        <div class="about__card glass-card">
+          <div class="about__card-icon">🎯</div>
+          <h3>Работаем на результат</h3>
+          <p>KPI — ваша прибыль. Чёткие цели, прозрачные отчёты, никакой воды.</p>
+        </div>
+        <div class="about__card glass-card">
+          <div class="about__card-icon">🤖</div>
+          <h3>ИИ на службе бизнеса</h3>
+          <p>ИИ-менеджеры, автоответы, автоматизация — ваш бизнес работает 24/7 без выходных.</p>
+        </div>
+        <div class="about__card glass-card">
+          <div class="about__card-icon">🔒</div>
+          <h3>Прозрачность</h3>
+          <p>Дашборды в реальном времени, ежедневные отчёты, полная ясность по каждому вложенному сому.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DIRECTIONS ========== -->
+<section class="section directions" id="directions">
+  <div class="container">
+    <div class="section__header reveal-up">
+      <div class="section__eyebrow">Наши направления</div>
+      <h2 class="section__title">10 направлений, которые<br/><span class="text-grad">двигают ваш бизнес</span></h2>
+      <p class="section__subtitle">Полный спектр digital-услуг под одной крышей.</p>
+    </div>
+
+    <div class="directions__grid">
+      <div class="dir-card glass-card reveal-up" data-delay="0">
+        <div class="dir-card__icon">🎯</div>
+        <h3>Таргетированная реклама</h3>
+        <p>Instagram, Facebook, ВКонтакте — точечно в вашу аудиторию</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="1">
+        <div class="dir-card__icon">🤖</div>
+        <h3>ИИ-менеджеры</h3>
+        <p>Виртуальный сотрудник отвечает клиентам 24/7</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="2">
+        <div class="dir-card__icon">🗄️</div>
+        <h3>CRM-системы</h3>
+        <p>Ни одна заявка не потеряется — все под контролем</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="3">
+        <div class="dir-card__icon">💻</div>
+        <h3>Создание сайтов</h3>
+        <p>Современные лендинги и многостраничные сайты</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="4">
+        <div class="dir-card__icon">🔍</div>
+        <h3>Анализ бизнеса</h3>
+        <p>Полный аудит, точки роста и план действий</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="5">
+        <div class="dir-card__icon">📊</div>
+        <h3>Анализ конкурентов</h3>
+        <p>Знаем, что делают конкуренты — используем это в вашу пользу</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="6">
+        <div class="dir-card__icon">📸</div>
+        <h3>Автоматизация Instagram</h3>
+        <p>Автоответы, прогрев, автоворонки в Direct</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="7">
+        <div class="dir-card__icon">💬</div>
+        <h3>Автоматизация WhatsApp</h3>
+        <p>Чат-боты и автоответы в WhatsApp Business</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="8">
+        <div class="dir-card__icon">✍️</div>
+        <h3>Контент стратегия</h3>
+        <p>Контент-план, сценарии Reels, которые продают</p>
+      </div>
+      <div class="dir-card glass-card reveal-up" data-delay="9">
+        <div class="dir-card__icon">🚀</div>
+        <h3>Маркетинг под ключ</h3>
+        <p>Берём весь маркетинг на себя — вы только продаёте</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section__header reveal-up">
+      <div class="section__eyebrow">Услуги и цены</div>
+      <h2 class="section__title">Прозрачные цены.<br/><span class="text-grad">Чёткий результат.</span></h2>
+      <p class="section__subtitle">Каждая услуга — это конкретный результат, а не просто работа.</p>
+    </div>
+
+    <!-- TARGETING -->
+    <div class="services__category reveal-up">
+      <div class="services__cat-title">
+        <span class="cat-icon">🎯</span>
+        Таргетированная реклама
+      </div>
+      <div class="services__grid">
+
+        <div class="srv-card glass-card" data-modal="target-start">
+          <div class="srv-card__badge">Старт</div>
+          <h3 class="srv-card__name">Разовый запуск рекламы</h3>
+          <div class="srv-card__price">3 000 <span>сом</span></div>
+          <p class="srv-card__desc">Быстрый запуск для тех, кто хочет проверить таргет</p>
+          <button class="btn btn--outline btn--sm srv-card__btn" data-modal="target-start">Подробнее →</button>
+        </div>
+
+        <div class="srv-card glass-card srv-card--mid" data-modal="target-complex">
+          <div class="srv-card__badge srv-card__badge--popular">Популярный</div>
+          <h3 class="srv-card__name">Комплексный таргет</h3>
+          <div class="srv-card__price">15 000 <span>сом</span></div>
+          <p class="srv-card__desc">Полный цикл: анализ, тест, оптимизация, отчёт</p>
+          <button class="btn btn--primary btn--sm srv-card__btn" data-modal="target-complex">Подробнее →</button>
+        </div>
+
+        <div class="srv-card glass-card srv-card--premium" data-modal="target-premium">
+          <div class="srv-card__badge srv-card__badge--premium">Премиум</div>
+          <h3 class="srv-card__name">Премиум таргет</h3>
+          <div class="srv-card__price">25 000 <span>сом</span></div>
+          <p class="srv-card__desc">Максимальный результат с анализом конкурентов и стратегией</p>
+          <button class="btn btn--glow-purple btn--sm srv-card__btn" data-modal="target-premium">Подробнее →</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- AI + SITE -->
+    <div class="services__category reveal-up">
+      <div class="services__cat-title">
+        <span class="cat-icon">🤖</span>
+        ИИ-менеджер и Сайты
+      </div>
+      <div class="services__grid services__grid--2">
+
+        <div class="srv-card glass-card srv-card--ai" data-modal="ai-manager">
+          <div class="srv-card__badge srv-card__badge--ai">ИИ 24/7</div>
+          <h3 class="srv-card__name">ИИ-менеджер</h3>
+          <div class="srv-card__price">13 000 <span>сом</span></div>
+          <p class="srv-card__desc">Виртуальный сотрудник, который отвечает клиентам круглосуточно</p>
+          <ul class="srv-card__features">
+            <li>Работа 24/7 без выходных</li>
+            <li>Автоответы и обработка заявок</li>
+            <li>Ответы на частые вопросы</li>
+          </ul>
+          <button class="btn btn--primary btn--sm srv-card__btn" data-modal="ai-manager">Подробнее →</button>
+        </div>
+
+        <div class="srv-card glass-card srv-card--site" data-modal="website">
+          <div class="srv-card__badge srv-card__badge--site">Сайты</div>
+          <h3 class="srv-card__name">Создание сайта</h3>
+          <div class="srv-card__price">от 10 000 <span>сом</span></div>
+          <p class="srv-card__desc">Современный адаптивный сайт с быстрой загрузкой</p>
+          <ul class="srv-card__features">
+            <li>Современный дизайн</li>
+            <li>Мобильная версия</li>
+            <li>Быстрая загрузка</li>
+          </ul>
+          <button class="btn btn--outline btn--sm srv-card__btn" data-modal="website">Подробнее →</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EXTRA SERVICES -->
+    <div class="services__category reveal-up">
+      <div class="services__cat-title">
+        <span class="cat-icon">➕</span>
+        Дополнительные услуги
+      </div>
+      <div class="extra-services__grid">
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">📊</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">Анализ конкурентов</span>
+            <span class="extra-srv__price">5 000 сом</span>
+          </div>
+        </div>
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">🔍</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">Аудит бизнеса</span>
+            <span class="extra-srv__price">5 000 сом</span>
+          </div>
+        </div>
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">🎬</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">Сценарий для Reels</span>
+            <span class="extra-srv__price">2 000 сом</span>
+          </div>
+        </div>
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">📅</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">Контент план</span>
+            <span class="extra-srv__price">3 000 сом</span>
+          </div>
+        </div>
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">🗄️</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">CRM-система</span>
+            <span class="extra-srv__price">от 15 000 сом</span>
+          </div>
+        </div>
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">💬</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">Автоматизация WhatsApp</span>
+            <span class="extra-srv__price">от 10 000 сом</span>
+          </div>
+        </div>
+        <div class="extra-srv glass-card">
+          <span class="extra-srv__icon">📸</span>
+          <div class="extra-srv__info">
+            <span class="extra-srv__name">Автоматизация Instagram</span>
+            <span class="extra-srv__price">от 10 000 сом</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== PACKAGES ========== -->
+<section class="section packages" id="packages">
+  <div class="container">
+    <div class="section__header reveal-up">
+      <div class="section__eyebrow">Готовые пакеты</div>
+      <h2 class="section__title">Выберите свой<br/><span class="text-grad">уровень роста</span></h2>
+      <p class="section__subtitle">Комплексные решения с выгодой по сравнению с отдельными услугами.</p>
+    </div>
+
+    <div class="packages__grid reveal-up">
+
+      <div class="pkg-card glass-card">
+        <div class="pkg-card__header">
+          <div class="pkg-card__name">START</div>
+          <div class="pkg-card__price">18 000 <span>сом</span></div>
+          <div class="pkg-card__economy">Экономия 8 000 сом</div>
+        </div>
+        <ul class="pkg-card__list">
+          <li>✓ Разовый таргет</li>
+          <li>✓ ИИ-менеджер</li>
+          <li>✓ Лендинг</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline btn--full">Заказать</a>
+      </div>
+
+      <div class="pkg-card glass-card">
+        <div class="pkg-card__header">
+          <div class="pkg-card__name">BUSINESS</div>
+          <div class="pkg-card__price">32 000 <span>сом</span></div>
+        </div>
+        <ul class="pkg-card__list">
+          <li>✓ Комплексный таргет</li>
+          <li>✓ ИИ-менеджер</li>
+          <li>✓ Лендинг</li>
+          <li>✓ Подключение заявок</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline btn--full">Заказать</a>
+      </div>
+
+      <div class="pkg-card pkg-card--featured glass-card">
+        <div class="pkg-card__top-badge">🔥 Хит</div>
+        <div class="pkg-card__header">
+          <div class="pkg-card__name">BUSINESS PLUS</div>
+          <div class="pkg-card__price">45 000 <span>сом</span></div>
+        </div>
+        <ul class="pkg-card__list">
+          <li>✓ Комплексный таргет</li>
+          <li>✓ ИИ-менеджер</li>
+          <li>✓ Сайт</li>
+          <li>✓ Анализ конкурентов</li>
+          <li>✓ Анализ бизнеса</li>
+          <li>✓ Контент-рекомендации</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary btn--full btn--glow">Заказать</a>
+      </div>
+
+      <div class="pkg-card glass-card">
+        <div class="pkg-card__header">
+          <div class="pkg-card__name">PREMIUM</div>
+          <div class="pkg-card__price">59 000 <span>сом</span></div>
+        </div>
+        <ul class="pkg-card__list">
+          <li>✓ Премиум таргет</li>
+          <li>✓ ИИ-менеджер</li>
+          <li>✓ Многостраничный сайт</li>
+          <li>✓ Маркетинговая стратегия</li>
+          <li>✓ Воронка продаж</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline btn--full">Заказать</a>
+      </div>
+
+      <div class="pkg-card glass-card">
+        <div class="pkg-card__header">
+          <div class="pkg-card__name">AUTOMATION PRO</div>
+          <div class="pkg-card__price">75 000 <span>сом</span></div>
+        </div>
+        <ul class="pkg-card__list">
+          <li>✓ Премиум таргет</li>
+          <li>✓ ИИ-менеджер</li>
+          <li>✓ Сайт</li>
+          <li>✓ CRM</li>
+          <li>✓ Авто Instagram</li>
+          <li>✓ Авто WhatsApp</li>
+          <li>✓ Воронка продаж</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline btn--full">Заказать</a>
+      </div>
+
+      <div class="pkg-card pkg-card--vip glass-card">
+        <div class="pkg-card__top-badge pkg-card__top-badge--vip">👑 VIP</div>
+        <div class="pkg-card__header">
+          <div class="pkg-card__name">VIP SYSTEM</div>
+          <div class="pkg-card__price">120 000 <span>сом</span></div>
+        </div>
+        <ul class="pkg-card__list">
+          <li>✓ Премиум таргет</li>
+          <li>✓ ИИ-менеджер</li>
+          <li>✓ Премиальный сайт</li>
+          <li>✓ CRM под ключ</li>
+          <li>✓ Авто Instagram + WhatsApp</li>
+          <li>✓ Анализ конкурентов</li>
+          <li>✓ Маркетинговая стратегия</li>
+          <li>✓ Контент план</li>
+          <li>✓ Воронка продаж</li>
+          <li>✓ Постоянная поддержка</li>
+        </ul>
+        <a href="#contact" class="btn btn--glow-gold btn--full">Заказать VIP</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== CASES ========== -->
+<section class="section cases" id="cases">
+  <div class="container">
+    <div class="section__header reveal-up">
+      <div class="section__eyebrow">Кейсы</div>
+      <h2 class="section__title">Ваш кейс может быть<br/><span class="text-grad">следующим</span></h2>
+      <p class="section__subtitle">Мы только открылись, но уже работаем над первыми результатами. Вот что планируем достичь.</p>
+    </div>
+
+    <div class="cases__grid">
+
+      <div class="case-card glass-card reveal-up" data-delay="0">
+        <div class="case-card__demo-badge">Демонстрационный пример</div>
+        <div class="case-card__niche">🏥 Медицинская клиника</div>
+        <div class="case-card__numbers">
+          <div class="case-card__num">
+            <div class="case-card__val text-grad">+312%</div>
+            <div class="case-card__metric">заявок в месяц</div>
+          </div>
+          <div class="case-card__num">
+            <div class="case-card__val text-grad">−58%</div>
+            <div class="case-card__metric">стоимость лида</div>
+          </div>
+        </div>
+        <div class="case-card__chart">
+          <div class="case-mini-bar" style="--h:20%"></div>
+          <div class="case-mini-bar" style="--h:35%"></div>
+          <div class="case-mini-bar" style="--h:45%"></div>
+          <div class="case-mini-bar case-mini-bar--accent" style="--h:75%"></div>
+          <div class="case-mini-bar case-mini-bar--accent" style="--h:82%"></div>
+          <div class="case-mini-bar case-mini-bar--accent" style="--h:92%"></div>
+        </div>
+        <p class="case-card__story">Таргет + ИИ-менеджер + автоворонка в WhatsApp. Ноль потерянных заявок.</p>
+      </div>
+
+      <div class="case-card glass-card reveal-up" data-delay="1">
+        <div class="case-card__demo-badge">Демонстрационный пример</div>
+        <div class="case-card__niche">🏋️ Фитнес-клуб</div>
+        <div class="case-card__numbers">
+          <div class="case-card__num">
+            <div class="case-card__val text-grad">×3.8</div>
+            <div class="case-card__metric">новых клиентов</div>
+          </div>
+          <div class="case-card__num">
+            <div class="case-card__val text-grad">+89%</div>
+            <div class="case-card__metric">конверсия в запись</div>
+          </div>
+        </div>
+        <div class="case-card__chart">
+          <div class="case-mini-bar" style="--h:25%"></div>
+          <div class="case-mini-bar" style="--h:30%"></div>
+          <div class="case-mini-bar" style="--h:50%"></div>
+          <div class="case-mini-bar case-mini-bar--accent" style="--h:65%"></div>
+          <div class="case-mini-bar case-mini-bar--accent" style="--h:78%"></div>
+          <div class="case-mini-bar case-mini-bar--accent" style="--h:95%"></div>
+        </div>
+        <p class="case-card__story">Комплексный таргет + ИИ-менеджер + CRM. Записи через Instagram 24/7.</p>
+      </div>
+
+      <div class="case-card case-card--cta glass-card reveal-up" data-delay="2">
+        <div class="case-card__cta-icon">🚀</div>
+        <h3>Станьте следующим!</h3>
+        <p>Оставьте заявку сегодня и мы проведём бесплатный аудит вашего бизнеса. Возможно, через 3 месяца ваш кейс будет здесь.</p>
+        <a href="#contact" class="btn btn--primary btn--glow">Получить аудит бесплатно</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="section__header reveal-up">
+      <div class="section__eyebrow">FAQ</div>
+      <h2 class="section__title">Частые вопросы</h2>
+    </div>
+
+    <div class="faq__list reveal-up">
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span>Сколько стоит запуск рекламы?</span>
+          <svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq__a">
+          <p>Разовый запуск — от 3 000 сом. Комплексный таргет — 15 000 сом. Премиум таргет — 25 000 сом. Выбор зависит от ваших целей. На бесплатной консультации мы порекомендуем оптимальный вариант.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span>Что такое ИИ-менеджер и зачем он нужен?</span>
+          <svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq__a">
+          <p>ИИ-менеджер — это виртуальный сотрудник, который отвечает вашим клиентам 24/7. Он обрабатывает заявки, отвечает на частые вопросы и не пропускает ни одного обращения, пока вы спите.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span>Когда ждать первых результатов?</span>
+          <svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq__a">
+          <p>Первые заявки обычно приходят в течение 3–7 дней после запуска. Стабильный поток формируется через 2–4 недели, когда мы собираем данные и оптимизируем кампании.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span>Подходит ли это для моей ниши?</span>
+          <svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq__a">
+          <p>Мы работаем практически с любым бизнесом: услуги, магазины, рестораны, клиники, фитнес, образование, строительство и другие. На консультации оценим потенциал именно вашей ниши.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span>Как проходит сотрудничество?</span>
+          <svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq__a">
+          <p>Всё начинается с бесплатного аудита. Затем — обсуждение стратегии, заключение договора, настройка и запуск. Вы получаете регулярные отчёты и всегда знаете, что происходит с вашим маркетингом.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <button class="faq__q" aria-expanded="false">
+          <span>Нужно ли разбираться в технических вопросах?</span>
+          <svg class="faq__chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="faq__a">
+          <p>Нет! Мы берём на себя всю техническую часть. От вас нужен только доступ к страницам и базовая информация о бизнесе. Остальное — наша работа.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact__inner">
+      <div class="contact__left reveal-up">
+        <div class="section__eyebrow">Связаться с нами</div>
+        <h2 class="section__title">Начнём прямо<br/><span class="text-grad">сегодня?</span></h2>
+        <p class="contact__desc">Оставьте заявку — мы проведём бесплатный аудит и покажем, как выстроить систему, которая приносит клиентов.</p>
+        <div class="contact__benefits">
+          <div class="contact__benefit"><span>⚡</span> Ответим в течение 30 минут</div>
+          <div class="contact__benefit"><span>🎁</span> Аудит бизнеса — бесплатно</div>
+          <div class="contact__benefit"><span>🤝</span> Без навязчивых продаж</div>
+        </div>
+
+        <div class="contact__socials">
+          <a href="https://www.instagram.com/bekbolsun.pro" target="_blank" class="contact__social-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            @bekbolsun.pro
+          </a>
+          <a href="https://www.instagram.com/leadcraft_agence" target="_blank" class="contact__social-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            @leadcraft_agence
+          </a>
+          <a href="https://wa.me/996508148962" target="_blank" class="contact__social-btn contact__social-btn--wa">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            +996 508 148 962
+          </a>
+        </div>
+      </div>
+
+      <div class="contact__form-wrap glass-card reveal-right">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Ваше имя</label>
+            <input class="form__input" type="text" id="name" name="name" placeholder="Айбек Кулов" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="phone">WhatsApp / Телефон</label>
+            <input class="form__input" type="tel" id="phone" name="phone" placeholder="+996 700 000 000" required />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="business">Сфера бизнеса</label>
+            <input class="form__input" type="text" id="business" name="business" placeholder="Ресторан, клиника, магазин..." />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="service">Интересующая услуга</label>
+            <select class="form__input form__select" id="service" name="service">
+              <option value="">Выберите услугу</option>
+              <option>Таргетированная реклама</option>
+              <option>ИИ-менеджер</option>
+              <option>CRM-система</option>
+              <option>Создание сайта</option>
+              <option>Готовый пакет</option>
+              <option>Маркетинг под ключ</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full btn--lg btn--glow">
+            Получить бесплатный аудит
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.5 9H14.5M14.5 9L10 4.5M14.5 9L10 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <p class="form__note">Нажимая, вы соглашаетесь с политикой конфиденциальности</p>
+        </form>
+        <div class="form__success" id="formSuccess" hidden>
+          <div class="form__success-ico">🎉</div>
+          <h3>Заявка отправлена!</h3>
+          <p>Мы свяжемся с вами в ближайшие 30 минут.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#" class="logo footer__logo">
+        <div class="logo__icon">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><path d="M16 2L28 9V23L16 30L4 23V9L16 2Z" stroke="url(#fg1)" stroke-width="1.5"/><circle cx="16" cy="16" r="4" fill="url(#fg1)" opacity="0.8"/><defs><linearGradient id="fg1" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient></defs></svg>
+        </div>
+        <span class="logo__text">LeadCraft</span>
+      </a>
+      <p class="footer__tagline">Строим системы роста бизнеса</p>
+      <p class="footer__year">Открылись в 2026 году · Бишкек, Кыргызстан</p>
+    </div>
+    <nav class="footer__nav">
+      <div class="footer__col">
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="#services">Таргет</a></li>
+          <li><a href="#services">ИИ-менеджер</a></li>
+          <li><a href="#services">CRM</a></li>
+          <li><a href="#services">Сайты</a></li>
+          <li><a href="#services">Автоматизация</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Компания</h4>
+        <ul>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#cases">Кейсы</a></li>
+          <li><a href="#packages">Пакеты</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="https://wa.me/996508148962" target="_blank">+996 508 148 962</a></li>
+          <li><a href="https://wa.me/996707230504" target="_blank">+996 707 230 504</a></li>
+          <li><a href="https://www.instagram.com/bekbolsun.pro" target="_blank">@bekbolsun.pro</a></li>
+          <li><a href="https://www.instagram.com/leadcraft_agence" target="_blank">@leadcraft_agence</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span>© 2026 LeadCraft. Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== SERVICE MODALS ========== -->
+<div class="modal-backdrop" id="modalBackdrop"></div>
+
+<div class="modal" id="modal-target-start">
+  <div class="modal__inner glass-card">
+    <button class="modal__close" aria-label="Закрыть">✕</button>
+    <div class="modal__icon">🎯</div>
+    <h2>Разовый запуск рекламы</h2>
+    <div class="modal__price">3 000 сом</div>
+    <div class="modal__section">
+      <h4>Что входит:</h4>
+      <ul><li>Настройка рекламной кампании</li><li>Подбор целевой аудитории</li><li>Запуск рекламы</li></ul>
+    </div>
+    <div class="modal__section">
+      <h4>Для кого подходит:</h4>
+      <p>Для тех, кто хочет попробовать таргет впервые или нужен быстрый запуск без углублённого анализа.</p>
+    </div>
+    <div class="modal__section">
+      <h4>Результаты:</h4>
+      <p>Первые заявки в течение 3–7 дней после запуска.</p>
+    </div>
+    <a href="#contact" class="btn btn--primary btn--full modal__cta" onclick="closeModal()">Заказать</a>
+  </div>
+</div>
+
+<div class="modal" id="modal-target-complex">
+  <div class="modal__inner glass-card">
+    <button class="modal__close" aria-label="Закрыть">✕</button>
+    <div class="modal__icon">🎯</div>
+    <h2>Комплексный таргет</h2>
+    <div class="modal__price">15 000 сом</div>
+    <div class="modal__section">
+      <h4>Что входит:</h4>
+      <ul><li>Анализ бизнеса и аудитории</li><li>Настройка рекламных кампаний</li><li>Тестирование рекламных связок</li><li>Оптимизация и масштабирование</li><li>Подробный отчёт по результатам</li></ul>
+    </div>
+    <div class="modal__section">
+      <h4>Для кого:</h4>
+      <p>Для бизнесов, которые хотят стабильный поток заявок с оптимизацией под лучшие результаты.</p>
+    </div>
+
+    <div class="modal__section">
+      <h4>Результаты:</h4>
+      <p>Стабильный поток заявок, снижение стоимости лида на 30–50%, рост конверсии.</p>
+    </div>
+    <a href="#contact" class="btn btn--primary btn--full modal__cta" onclick="closeModal()">Заказать</a>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="modal" id="modal-target-premium">
+  <div class="modal__inner glass-card">
+    <button class="modal__close" aria-label="Закрыть">✕</button>
+    <div class="modal__icon">⭐</div>
+    <h2>Премиум таргет</h2>
+    <div class="modal__price">25 000 сом</div>
+    <div class="modal__section">
+      <h4>Что входит:</h4>
+      <ul><li>Всё из комплексного тарифа</li><li>Глубокий анализ конкурентов</li><li>Анализ слабых сторон бизнеса</li><li>Индивидуальная маркетинговая стратегия</li><li>Сценарий от маркетолога</li><li>Контент-рекомендации</li></ul>
+    </div>
+    <div class="modal__section">
+      <h4>Для кого:</h4>
+      <p>Для бизнесов, которые хотят максимальный результат и полное погружение команды.</p>
+    </div>
+    <div class="modal__section">
+      <h4>Результаты:</h4>
+      <p>Максимальная отдача от рекламного бюджета, стратегия роста на 3–6 месяцев.</p>
+    </div>
+    <a href="#contact" class="btn btn--primary btn--full modal__cta" onclick="closeModal()">Заказать</a>
+  </div>
+</div>
+
+
+<div class="modal" id="modal-ai-manager">
+  <div class="modal__inner glass-card">
+    <button class="modal__close" aria-label="Закрыть">✕</button>
+    <div class="modal__icon">🤖</div>
+    <h2>ИИ-менеджер</h2>
+    <div class="modal__price">13 000 сом</div>
+    <div class="modal__section">
+      <h4>Что входит:</h4>
+      <ul><li>Настройка и интеграция ИИ-менеджера</li><li>Работа 24/7 без выходных</li><li>Автоматические ответы клиентам</li><li>Обработка входящих заявок</li><li>Ответы на частые вопросы</li></ul>
+    </div>
+    <div class="modal__section">
+      <h4>Для кого:</h4>
+      <p>Для любого бизнеса, который не хочет терять клиентов из-за несвоевременных ответов.</p>
+    </div>
+    <div class="modal__section">
+      <h4>Результаты:</h4>
+      <p>100% охват заявок, скорость ответа — до 5 секунд, рост конверсии из заявки в клиента.</p>
+    </div>
+    <a href="#contact" class="btn btn--primary btn--full modal__cta" onclick="closeModal()">Заказать</a>
+  </div>
+</div>
+
+<div class="modal" id="modal-website">
+  <div class="modal__inner glass-card">
+    <button class="modal__close" aria-label="Закрыть">✕</button>
+    <div class="modal__icon">💻</div>
+    <h2>Создание сайта</h2>
+    <div class="modal__price">от 10 000 сом</div>
+    <div class="modal__section">
+      <h4>Что входит:</h4>
+      <ul><li>Современный дизайн под ваш бренд</li><li>Полная адаптивность (мобайл + десктоп)</li><li>Быстрая загрузка страниц</li><li>SEO-оптимизация</li></ul>
+    </div>
+    <div class="modal__section">
+      <h4>Для кого:</h4>
+      <p>Для бизнесов, которым нужен профессиональный онлайн-присутствие для конвертации трафика в клиентов.</p>
+    </div>
+    <div class="modal__section">
+      <h4>Результаты:</h4>
+      <p>Продающий сайт, который работает на вас 24/7 и конвертирует посетителей в заявки.</p>
+    </div>
+    <a href="#contact" class="btn btn--primary btn--full modal__cta" onclick="closeModal()">Заказать</a>
+  </div>
+</div>
+
+<!-- ========== FLOATING ASSISTANT ========== -->
+<div class="assistant" id="assistant">
+  <button class="assistant__btn" id="assistantBtn" aria-label="Помощник">
+    <div class="assistant__avatar">🤖</div>
+    <div class="assistant__pulse"></div>
+  </button>
+  <div class="assistant__bubble" id="assistantBubble"></div>
+  <div class="assistant__panel" id="assistantPanel">
+    <div class="assistant__panel-header">
+      <div class="assistant__panel-title">
+        <span>🤖</span> ИИ-помощник
+      </div>
+      <button class="assistant__panel-close" id="assistantClose">✕</button>
+    </div>
+    <div class="assistant__panel-body">
+      <p class="assistant__intro">Привет! Я помогу разобраться в наших услугах простыми словами 👋</p>
+      <div class="assistant__topics">
+        <button class="assistant__topic" data-topic="target">🎯 Что такое таргет?</button>
+        <button class="assistant__topic" data-topic="crm">🗄️ Что такое CRM?</button>
+        <button class="assistant__topic" data-topic="ai">🤖 Что такое ИИ-менеджер?</button>
+        <button class="assistant__topic" data-topic="automation">⚡ Что такое автоматизация?</button>
+        <button class="assistant__topic" data-topic="package">📦 Как выбрать пакет?</button>
+        <button class="assistant__topic" data-topic="result">📈 Когда будут результаты?</button>
+        <button class="assistant__topic" data-topic="price">💰 Сколько это стоит?</button>
+
+<button class="assistant__topic" data-topic="lead">🔥 Как вы приводите клиентов?</button>
+
+<button class="assistant__topic" data-topic="bot">💬 Что умеет чат-бот?</button>
+
+<button class="assistant__topic" data-topic="sales">🛒 Как увеличить продажи?</button>
+
+<button class="assistant__topic" data-topic="instagram">📱 Продвижение в Instagram</button>
+
+<button class="assistant__topic" data-topic="ads">📢 Как работает реклама?</button>
+
+<button class="assistant__topic" data-topic="audit">🔍 Нужен ли аудит бизнеса?</button>
+
+<button class="assistant__topic" data-topic="cases">🏆 Кейсы и результаты</button>
+
+<button class="assistant__topic" data-topic="time">⏳ Сколько занимает запуск?</button>
+
+<button class="assistant__topic" data-topic="support">🛠️ Есть ли поддержка?</button>
+
+<button class="assistant__topic" data-topic="consultation">📞 Бесплатная консультация</button>
+
+<button class="assistant__topic" data-topic="website">🌐 Нужен ли сайт?</button>
+
+<button class="assistant__topic" data-topic="clients">👥 Откуда приходят клиенты?</button>
+
+<button class="assistant__topic" data-topic="competitors">⚔️ Как обойти конкурентов?</button>
+
+<button class="assistant__topic" data-topic="roi">📊 Окупится ли реклама?</button>
+
+<button class="assistant__topic" data-topic="setup">🚀 Что входит в настройку?</button>
+
+<button class="assistant__topic" data-topic="funnel">🎯 Что такое воронка продаж?</button>
+
+<button class="assistant__topic" data-topic="integration">🔗 Какие есть интеграции?</button>
+
+<button class="assistant__topic" data-topic="whyus">⭐ Почему выбирают нас?</button>
+
+<button class="assistant__topic" data-topic="guarantee">✅ Какие гарантии?</button>
+      </div>
+      <div class="assistant__answer" id="assistantAnswer"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== WHATSAPP ========== -->
+<div class="wa-widget" id="waWidget">
+  <div class="wa-widget__panel" id="waPanel" hidden>
+    <div class="wa-widget__header">
+      <div class="wa-widget__header-info">
+        <div class="wa-widget__avatar">LC</div>
+        <div>
+          <div class="wa-widget__name">LeadCraft</div>
+          <div class="wa-widget__status"><span class="dot-live"></span>Онлайн</div>
+        </div>
+      </div>
+      <button class="wa-widget__close" id="waPanelClose">✕</button>
+    </div>
+    <div class="wa-widget__body">
+      <div class="wa-widget__msg">
+        Привет! 👋 Готовы помочь. Напишите нам — ответим в течение нескольких минут.
+      </div>
+    </div>
+    <div class="wa-widget__numbers">
+      <a href="https://wa.me/996508148962" target="_blank" class="wa-widget__number">
+        <span>📱</span> +996 508 148 962
+      </a>
+      <a href="https://wa.me/996707230504" target="_blank" class="wa-widget__number">
+        <span>📱</span> +996 707 230 504
+      </a>
+    </div>
+  </div>
+  <button class="wa-widget__btn" id="waBtn" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <div class="wa-widget__pulse"></div>
+  </button>
+</div>
+
+<!-- ========== AI CHAT ========== -->
+<div class="ai-chat" id="aiChat">
+  <div class="ai-chat__panel" id="aiChatPanel" hidden>
+    <div class="ai-chat__header">
+      <div class="ai-chat__title"><span>💬</span> Быстрые ответы</div>
+      <button class="ai-chat__close" id="aiChatClose">✕</button>
+    </div>
+    <div class="ai-chat__messages" id="aiChatMessages">
+      <div class="ai-chat__msg ai-chat__msg--bot">
+        Привет! Выберите вопрос, и я отвечу 👇
+      </div>
+    </div>
+    <div class="ai-chat__questions">
+      <button class="ai-chat__q" data-a="Разовый запуск — от 3 000 сом. Комплексный — 15 000 сом. Премиум — 25 000 сом. Выбор зависит от ваших целей!">💰 Сколько стоит таргет?</button>
+      <button class="ai-chat__q" data-a="ИИ-менеджер работает 24/7: автоматически отвечает клиентам, обрабатывает заявки и отвечает на частые вопросы. Цена — 13 000 сом.">🤖 Что входит в ИИ-менеджер?</button>
+      <button class="ai-chat__q" data-a="Оставьте заявку через форму или напишите нам в WhatsApp. Мы обсудим детали, и начнём работу уже через 1–3 дня!">💻 Как заказать сайт?</button>
+      <button class="ai-chat__q" data-a="После запуска рекламы первые заявки приходят через 3–7 дней. Стабильный поток — через 2–4 недели.">⏱ Сколько длится запуск?</button>
+    </div>
+  </div>
+
+  <button class="ai-chat__btn" id="aiChatBtn" aria-label="Задать вопрос">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    <span>Задать вопрос</span>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
